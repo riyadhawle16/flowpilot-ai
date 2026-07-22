@@ -13,7 +13,7 @@ import './Navbar.css';
  * When unauthenticated: brand + Login / Sign Up links.
  */
 function Navbar() {
-  const { user }            = useAuth();
+  const { user, logout }    = useAuth();
   const { isDark, toggleTheme } = useTheme();
   const { toggle: toggleSidebar } = useSidebar();
   const location = useLocation();
@@ -80,6 +80,16 @@ function Navbar() {
                 </span>
                 <span className="navbar__user-name">{user.name}</span>
               </div>
+
+              <button
+                className="navbar__logout-btn"
+                onClick={logout}
+                aria-label="Log out"
+                title="Log out"
+                type="button"
+              >
+                Log out
+              </button>
             </>
           ) : (
             /* ── Unauthenticated: links ── */

@@ -166,6 +166,26 @@
   white-space: nowrap;
 }
 
+.navbar__logout-btn {
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color var(--transition), color var(--transition), background var(--transition);
+}
+
+.navbar__logout-btn:hover {
+  border-color: #fca5a5;
+  color: #ef4444;
+  background: #fee2e2;
+}
+
 /* Unauthenticated hamburger (mobile) */
 .navbar__hamburger {
   display: none;
